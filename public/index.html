@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>PsicoApp - Gestão de Consultas</title>
+  <link rel="icon" type="image/png" href="../log.png">
+  <link rel="stylesheet" href="../public/css/style.css">
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#667eea">
+  <!-- PWA Meta Tags -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="PsicoApp">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="mask-icon" href="icon-192.png" color="#667eea">
+<meta name="msapplication-TileImage" content="icon-192.png">
+<meta name="msapplication-TileColor" content="#667eea">
+</head>
+<body>
+  <div id="root"></div>
+  
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="../public/js/app.js"></script>
+  
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('Service Worker registrado'))
+        .catch(err => console.error('Erro no Service Worker:', err));
+    }
+  </script>
+</body>
+</html>
